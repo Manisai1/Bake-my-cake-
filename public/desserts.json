@@ -1,0 +1,14 @@
+[
+  { "id": 1, "name": "Chocolate Truffle Cake", "type": "Cake", "price": 450, "rating": 4.8, "emoji": "🍫", "description": "Rich, decadent chocolate layers with silky ganache." },
+  { "id": 2, "name": "Red Velvet Cupcake", "type": "Cupcake", "price": 90, "rating": 4.6, "emoji": "🧁", "description": "Classic red velvet topped with cream cheese frosting." },
+  { "id": 3, "name": "Blueberry Cheesecake", "type": "Cheesecake", "price": 380, "rating": 4.9, "emoji": "🍰", "description": "Creamy baked cheesecake with a tangy blueberry swirl." },
+  { "id": 4, "name": "Classic Croissant", "type": "Pastry", "price": 60, "rating": 4.4, "emoji": "🥐", "description": "Buttery, flaky, and baked fresh every morning." },
+  { "id": 5, "name": "Choco Chip Cookie", "type": "Cookie", "price": 40, "rating": 4.5, "emoji": "🍪", "description": "Crisp edges, gooey center, loaded with chocolate chips." },
+  { "id": 6, "name": "Strawberry Tart", "type": "Pastry", "price": 150, "rating": 4.3, "emoji": "🍓", "description": "Crumbly tart shell filled with vanilla custard and fresh strawberries." },
+  { "id": 7, "name": "Vanilla Bean Cupcake", "type": "Cupcake", "price": 85, "rating": 4.2, "emoji": "🧁", "description": "Light vanilla sponge with a swirl of buttercream." },
+  { "id": 8, "name": "Black Forest Cake", "type": "Cake", "price": 480, "rating": 4.7, "emoji": "🎂", "description": "Chocolate sponge, whipped cream, and cherries." },
+  { "id": 9, "name": "New York Cheesecake", "type": "Cheesecake", "price": 400, "rating": 4.6, "emoji": "🍰", "description": "Dense, creamy, and baked to golden perfection." },
+  { "id": 10, "name": "Oatmeal Raisin Cookie", "type": "Cookie", "price": 45, "rating": 4.0, "emoji": "🍪", "description": "Chewy oats with a hint of cinnamon and raisins." },
+  { "id": 11, "name": "Almond Croissant", "type": "Pastry", "price": 95, "rating": 4.5, "emoji": "🥐", "description": "Filled with almond cream and topped with sliced almonds." },
+  { "id": 12, "name": "Red Velvet Cake", "type": "Cake", "price": 460, "rating": 4.7, "emoji": "🎂", "description": "Soft red velvet layers with cream cheese frosting." }
+]
